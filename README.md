@@ -26,10 +26,9 @@ How to Run Locally
 2. Open `index.html` in your browser
 3. Or use VS Code with Live Server
 
-## 👤 Author
-**Your Name**
-- GitHub: [@YOURUSERNAME](https://github.com/YOURUSERNAME)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
+Author
+Asanda Ngiba
+- GitHub: [@asandangiba5-hash](https://github.com/asandangiba5-hash)
+- LinkedIn: [Your LinkedIn]www.linkedin.com/in/asanda-ngiba-64705a291
 
-## 📄 License
-MIT
+
